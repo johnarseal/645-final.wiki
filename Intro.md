@@ -1,7 +1,7 @@
 
 ### 这个数据包含已经分成8类的1500张图片
 
-### 整个算法用的是**Bag of Words (BOW)**的思想，基本的算法流程如下
+### 整个算法用的是Bag of Words (BOW)的思想，基本的算法流程如下
 
 1. 用20个filters（具体什么样的filters write-up里有讲）对每张image做convolution，由于每张image有RGB 3个通道（如果是grayscale的也先扩展成RGB），因此每张image的每个像素点（pixel）我们会得到一个60维向量
  
