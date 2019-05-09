@@ -55,6 +55,6 @@ def getHistFeature(centroids,imgConvolve):
 ### Lin 在这个过程中不需要写API  
 
 ## Query
-Guanhao 直接复用 **singleConvolve** 即可  
-Zhen 直接复用 **getHistFeature** 即可  
-Lin 需要用Distributed KNN找histogram feature最近的Neighbor 
+### Guanhao 直接复用 **singleConvolve** 即可  
+### Zhen 直接复用 **getHistFeature** 即可  
+### Lin 需要用Distributed KNN找histogram feature最近的Neighbor 
