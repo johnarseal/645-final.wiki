@@ -18,7 +18,7 @@ def batchSampleConvolve(directory, alpha):
   return M: (alpha*N) x 60 matrix. Where N is the number of images
   """
 ```
-   对directory（可能有sub-directory）中的每张图片做卷积，每张图片会得到MxNx60的矩阵，M和N是图片的shape。但此时不可能把每张图片的所有像素都拿去做K-means，那样像素点太多了。所以对每张图片只随机sample alpha个像素点。所以最后会得一个(alpha*N) x 60的二维矩阵，N是图片的数目
+   对directory（可能有sub-directory）中的每张图片做卷积，每张图片会得到MxNx60的矩阵，M和N是图片的shape。但此时不可能把每张图片的所有像素都拿去做K-means，那样像素点太多了。所以对每张图片只随机sample alpha个像素点。所以最后会得一个(alpha*n) x 60的二维矩阵，n是图片的数目
 
 **2.  singleConvolve**
 ```python
